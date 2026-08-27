@@ -94,4 +94,3 @@ As I continue developing my SQL and analytics skills, I plan to:
 - create more original analytical questions
 - combine SQL with Excel, Python/Pandas, and Tableau
 - eventually apply these skills to economics and public-policy datasets
-- 
